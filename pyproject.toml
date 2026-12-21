@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Local MCP server proxy for EasIFA Agent Gateway HTTP endpoints"
 readme = "README.md"
 requires-python = ">=3.10"
-license = { text = "MIT" }
+license = { file = "LICENSE" }
 authors = [
   { name = "Xiaorui Wang" },
 ]
